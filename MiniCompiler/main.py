@@ -37,9 +37,9 @@ def run_compiler(code):
     parser = Parser(tokens)
     try:
         parser.parse()
-        print("Syntax OK ✅")
+        print("Syntax OK ")
     except Exception as e:
-        print("Syntax Error ❌", e)
+        print("Syntax Error ", e)
         return
 
     # Semantic Analysis
